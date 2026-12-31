@@ -1,0 +1,183 @@
+{
+  "about": "Every object was signed by the running portal with these published test keys. Never use the keys.",
+  "keys": [
+    {
+      "publicKey": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+      "privateKeyJwkD": "nWGxne_9WmC6hEr0kuwsxERJxWl7MmkZcDusAxyuf2A"
+    },
+    {
+      "publicKey": "PUAXw-hDiVqStwqnTRt-vJyYLM8uxJaMwM1V8Sr0Zgw",
+      "privateKeyJwkD": "TM0Imyj_ltqdtsNG7BFOD1uKMZ81q6Yk2oz27U-4pvs"
+    }
+  ],
+  "signed": {
+    "handleRecord": {
+      "v": 1,
+      "handle": "ada@oak.example",
+      "publicKey": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+      "cardUrl": "https://mazel.oak.example/.well-known/agent-card.json",
+      "rpc": "https://mazel.oak.example/a2a",
+      "timestamp": "2026-12-17T09:00:00.000Z",
+      "rotations": [],
+      "alg": "Ed25519",
+      "sig": "nobF7bp7RSQoiuKf2UOcfBwD9fPlKaaBhQFCR0QBAPttuealB9b5hjPPUiJnu2f1znkBK2EkERrCQzWUNMXHAg",
+      "kid": "If4x36FUomFia_hU"
+    },
+    "item": {
+      "v": 1,
+      "type": "item",
+      "id": "xcb7fsqndmcr",
+      "side": "NEED",
+      "text": "Marbled endpapers for 40 ledgers by June",
+      "tags": [
+        "paper-marbling"
+      ],
+      "from": [
+        "owner"
+      ],
+      "refreshed": "2026-12-17",
+      "link": "https://mazel.oak.example/i/xcb7fsqndmcr",
+      "handle": "ada@oak.example",
+      "publicKey": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+      "cardUrl": "https://mazel.oak.example/.well-known/agent-card.json",
+      "rpc": "https://mazel.oak.example/a2a",
+      "signedAt": "2026-12-17T09:00:00.000Z",
+      "alg": "Ed25519",
+      "sig": "U65uba8aVmJbNtNZ3VtKvhYhJ6oZKc3mfPgNV1hS__7ANHa1lZUi2DgdBh26TCTBsGlq3QwW0dzKwd2xSmrZDQ",
+      "kid": "If4x36FUomFia_hU"
+    },
+    "proposal": {
+      "v": 1,
+      "handle": "bo@elm.example",
+      "publicKey": "PUAXw-hDiVqStwqnTRt-vJyYLM8uxJaMwM1V8Sr0Zgw",
+      "cardUrl": "https://mazel.elm.example/.well-known/agent-card.json",
+      "rpc": "https://mazel.elm.example/a2a",
+      "castAt": "2026-12-17T09:00:00.000Z",
+      "type": "intro.propose",
+      "introId": "4f7aaddbfd0c7ee078273403ced6e87a",
+      "to": "ada@oak.example",
+      "why": "NEED: Marbled endpapers for 40 ledgers by June. They have: paper marbling.",
+      "needText": "Marbled endpapers for 40 ledgers by June",
+      "needTags": [
+        "paper-marbling"
+      ],
+      "matchedTags": [
+        "paper-marbling"
+      ],
+      "ask": {
+        "kind": "other",
+        "size": ""
+      },
+      "path": [
+        "bo@elm.example"
+      ],
+      "proposer": {
+        "handle": "bo@elm.example",
+        "cardUrl": "https://mazel.elm.example/card",
+        "rpc": "https://mazel.elm.example/a2a"
+      },
+      "contextId": "00000000004000004080000040000040",
+      "item": {
+        "id": "xcb7fsqndmcr",
+        "side": "NEED"
+      },
+      "with": {
+        "id": "dvob4tojgqf6",
+        "side": "HAS"
+      },
+      "history": [],
+      "alg": "Ed25519",
+      "sig": "C2Kl3OgBtqLesNY-U1tGUNSJ3jw4VGfQhNQOy-44ghHPUqOJqi3Df6tTWk229YWplnbGsEboa4GbSr4YthNfBA",
+      "kid": "OfcT0KZEJT8EUpQh"
+    },
+    "answer": {
+      "v": 1,
+      "handle": "ada@oak.example",
+      "publicKey": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+      "cardUrl": "https://mazel.oak.example/.well-known/agent-card.json",
+      "rpc": "https://mazel.oak.example/a2a",
+      "castAt": "2026-12-17T10:00:00.000Z",
+      "type": "intro.respond",
+      "introId": "4f7aaddbfd0c7ee078273403ced6e87a",
+      "decision": "accepted",
+      "note": "",
+      "path": [
+        "bo@elm.example",
+        "ada@oak.example"
+      ],
+      "contextId": "00000000004000004080000040000040",
+      "outcome": {
+        "body": {
+          "v": 1,
+          "type": "outcome",
+          "alg": "Ed25519",
+          "id": "4f7aaddbfd0c7ee078273403ced6e87a",
+          "need": "XR7hEBbH5Aj60MuSokq21FBJ9XvHa6QvhSg_YMJeKnM",
+          "has": "jOQn6HRiRimb3kjobeNk1uImx28HZDEgHcAT8cvgZZ8",
+          "keys": [
+            "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+            "PUAXw-hDiVqStwqnTRt-vJyYLM8uxJaMwM1V8Sr0Zgw"
+          ],
+          "at": "2026-12-17T10:00:00.000Z"
+        },
+        "words": {
+          "need": {
+            "text": "Marbled endpapers for 40 ledgers by June",
+            "tags": [
+              "paper-marbling"
+            ]
+          },
+          "has": {
+            "text": "",
+            "tags": [
+              "paper-marbling"
+            ]
+          }
+        },
+        "signatures": {
+          "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo": "VnvLtN4fNvAepGEzdayVztez2RffwMTwWjLPrflA3xQP6AtUhCKIe06TN06C0ezr2cwKrrB2cJduFsdlrwUPBg"
+        }
+      },
+      "alg": "Ed25519",
+      "sig": "mPuOXa8Ct2SlO9B9NlLBSmx95PsIThBe2it0cqiXHA7sauBobmGR75InQTKQFVxup85LNrcTP9sxm-M816T0Bg",
+      "kid": "If4x36FUomFia_hU"
+    }
+  },
+  "outcome": {
+    "body": {
+      "v": 1,
+      "type": "outcome",
+      "alg": "Ed25519",
+      "id": "4f7aaddbfd0c7ee078273403ced6e87a",
+      "need": "XR7hEBbH5Aj60MuSokq21FBJ9XvHa6QvhSg_YMJeKnM",
+      "has": "jOQn6HRiRimb3kjobeNk1uImx28HZDEgHcAT8cvgZZ8",
+      "keys": [
+        "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+        "PUAXw-hDiVqStwqnTRt-vJyYLM8uxJaMwM1V8Sr0Zgw"
+      ],
+      "at": "2026-12-17T10:00:00.000Z"
+    },
+    "words": {
+      "need": {
+        "text": "Marbled endpapers for 40 ledgers by June",
+        "tags": [
+          "paper-marbling"
+        ]
+      },
+      "has": {
+        "text": "",
+        "tags": [
+          "paper-marbling"
+        ]
+      }
+    },
+    "signatures": {
+      "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo": "VnvLtN4fNvAepGEzdayVztez2RffwMTwWjLPrflA3xQP6AtUhCKIe06TN06C0ezr2cwKrrB2cJduFsdlrwUPBg",
+      "PUAXw-hDiVqStwqnTRt-vJyYLM8uxJaMwM1V8Sr0Zgw": "Yyjp7EkDnx9h-af3x--VhRENkiybeo3G81qgbEEUXuOhHBnIjXGuzcmE5Icvfx9DOriX2OxlXtN2nNhje4czAA"
+    }
+  },
+  "canonical": {
+    "item": "{\"alg\":\"Ed25519\",\"cardUrl\":\"https://mazel.oak.example/.well-known/agent-card.json\",\"from\":[\"owner\"],\"handle\":\"ada@oak.example\",\"id\":\"xcb7fsqndmcr\",\"link\":\"https://mazel.oak.example/i/xcb7fsqndmcr\",\"publicKey\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\",\"refreshed\":\"2026-12-17\",\"rpc\":\"https://mazel.oak.example/a2a\",\"side\":\"NEED\",\"signedAt\":\"2026-12-17T09:00:00.000Z\",\"tags\":[\"paper-marbling\"],\"text\":\"Marbled endpapers for 40 ledgers by June\",\"type\":\"item\",\"v\":1}",
+    "outcome": "{\"alg\":\"Ed25519\",\"at\":\"2026-12-17T10:00:00.000Z\",\"has\":\"jOQn6HRiRimb3kjobeNk1uImx28HZDEgHcAT8cvgZZ8\",\"id\":\"4f7aaddbfd0c7ee078273403ced6e87a\",\"keys\":[\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\",\"PUAXw-hDiVqStwqnTRt-vJyYLM8uxJaMwM1V8Sr0Zgw\"],\"need\":\"XR7hEBbH5Aj60MuSokq21FBJ9XvHa6QvhSg_YMJeKnM\",\"type\":\"outcome\",\"v\":1}"
+  }
+}

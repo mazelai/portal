@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "type": "rotation",
+  "alg": "Ed25519",
+  "handle": "avery@mazel",
+  "oldKey": "LMdF52HYxCcmuPpfoZ61AhfxEMEU3xww8p5zhPWPXNY",
+  "oldKid": "ga1Kj39vQhW9UYJk",
+  "newKey": "ZelasbPG_zbHexCmUh5Uho_-QxqZX7Wpj2Q-5kJ2uls",
+  "newKid": "bYgILJR9e5rj1iSg",
+  "timestamp": "2026-12-31T22:04:21.557Z",
+  "sig": "QjXO-5ANPOJC27hT_0Ncp3fqQKpEc46u3vjWzEZrjCjsNYaPR5rf-yslXyu0V6HEIdzYUEa6ICnwsZUjeETgBw",
+  "kid": "ga1Kj39vQhW9UYJk",
+  "newSig": "peW7NDk4zQcrOmpM39cUz2rcePFQM4z2vgvujD5ueZoBXG_Pz85l58GL86dDSWP1n4vVyF2wWNQFgcMN02kxBg"
+}

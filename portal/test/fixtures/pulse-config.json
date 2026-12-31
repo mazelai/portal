@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "id": "p1",
+  "error": {
+    "code": -32003,
+    "message": "PushNotificationNotSupported: this portal does not send push notifications to a web address yet. Nothing was kept."
+  }
+}

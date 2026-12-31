@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "version": "0.7.0",
+ "date": "2026-12-31",
+ "sha256": "7e6349437c633a1c4caaff60e21c59041e03dfc751d591fc24bb8516d92570a2",
+ "mazel_mjs": "83e54afd08150eccc24a59917a402f3e9bbb4bf395b3229ba28f524e221f362c",
+ "new": [
+  "Your username is written the long way everywhere, like Lea@mazel.",
+  "Your Mazel inbox has a welcome message with everything you may need later.",
+  "A line you hide stays hidden, also in links you sent before.",
+  "A new private link shuts out every older link.",
+  "Times show in your own time zone."
+ ]
+}

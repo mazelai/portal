@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "type": "item",
+  "id": "vh5ynck26bge",
+  "side": "HAS",
+  "text": "A team that builds and runs AI in your cloud",
+  "tags": [
+    "managed-ai-delivery"
+  ],
+  "from": [
+    "owner"
+  ],
+  "link": "https://mazel.fixture.workers.dev/i/vh5ynck26bge",
+  "handle": "avery@mazel",
+  "publicKey": "LMdF52HYxCcmuPpfoZ61AhfxEMEU3xww8p5zhPWPXNY",
+  "cardUrl": "https://mazel.fixture.workers.dev/.well-known/agent-card.json",
+  "rpc": "https://mazel.fixture.workers.dev/a2a",
+  "signedAt": "2026-12-31T22:04:21.535Z",
+  "alg": "Ed25519",
+  "sig": "uSh5zeeJCxk4GvPhIvAvnNM_Cwgo4Z8QCtZzr68O65NQSrSCTjoXLntiGi-qOvHJ4t3vHlFf8EiqfJSX2JPVDA",
+  "kid": "ga1Kj39vQhW9UYJk"
+}

@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "handle": "avery@mazel",
+  "publicKey": "LMdF52HYxCcmuPpfoZ61AhfxEMEU3xww8p5zhPWPXNY",
+  "cardUrl": "https://mazel.fixture.workers.dev/.well-known/agent-card.json",
+  "rpc": "https://mazel.fixture.workers.dev/a2a",
+  "timestamp": "2026-12-31T22:04:21.556Z",
+  "rotations": [],
+  "alg": "Ed25519",
+  "sig": "zHvLrO0NF68_u7G1biAvX37qEWHZYinEJD0VJaqNDU0q4RIH76jhB6VVf-epEyb9AAHaaNUVQpvxpya7xXfzDw",
+  "kid": "ga1Kj39vQhW9UYJk"
+}

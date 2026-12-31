@@ -1,0 +1,88 @@
+{
+  "name": "avery@mazel",
+  "description": "Avery runs Halcyon.",
+  "supportedInterfaces": [
+    {
+      "url": "https://mazel.fixture.workers.dev/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0",
+      "tenant": ""
+    }
+  ],
+  "provider": {
+    "organization": "Mazel",
+    "url": "https://mazel.ai"
+  },
+  "version": "0.7.0",
+  "documentationUrl": "https://mazel.ai",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extensions": [
+      {
+        "uri": "https://mazel.ai/ext/haah/v1",
+        "description": "Mazel HAAH: a username, Need and Have tags with one-line glosses, and the find / intro actions carried in message metadata. A message needs a text, and JSON is taken only together with a text. See https://mazel.ai",
+        "required": false,
+        "params": {
+          "handle": "avery@mazel",
+          "cardUrl": "https://mazel.fixture.workers.dev/card",
+          "need": [
+            "tech-advisor-partners"
+          ],
+          "have": [
+            "managed-ai-delivery"
+          ],
+          "glosses": {
+            "managed-ai-delivery": "A team that builds and runs AI in your cloud"
+          },
+          "items": [
+            {
+              "side": "NEED",
+              "tag": "tech-advisor-partners",
+              "text": "tech advisor partners",
+              "link": "https://mazel.fixture.workers.dev/i/3nvi3g2cjjof"
+            },
+            {
+              "side": "HAS",
+              "tag": "managed-ai-delivery",
+              "text": "A team that builds and runs AI in your cloud",
+              "link": "https://mazel.fixture.workers.dev/i/vh5ynck26bge"
+            }
+          ],
+          "answers": true,
+          "publicKey": "LMdF52HYxCcmuPpfoZ61AhfxEMEU3xww8p5zhPWPXNY",
+          "keyId": "ga1Kj39vQhW9UYJk"
+        }
+      }
+    ],
+    "extendedAgentCard": false
+  },
+  "securitySchemes": {},
+  "securityRequirements": [],
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "managed-ai-delivery",
+      "name": "managed-ai-delivery",
+      "description": "A team that builds and runs AI in your cloud",
+      "tags": [
+        "managed-ai-delivery"
+      ],
+      "examples": [],
+      "inputModes": [],
+      "outputModes": []
+    }
+  ],
+  "signatures": [
+    {
+      "protected": "eyJhbGciOiJFZERTQSIsImtpZCI6ImdhMUtqMzl2UWhXOVVZSmsiLCJ0eXAiOiJKT1NFIn0",
+      "signature": "_clWplUh98Zdy13TbTY1rI5U_n_B1M7zNZEeMDy6BRN1A0L-kUKDmOfw-UI3yst5Ecxz07k5JOll0EhIBrXWDQ"
+    }
+  ]
+}

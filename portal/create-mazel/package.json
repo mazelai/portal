@@ -1,0 +1,42 @@
+{
+  "name": "create-mazel",
+  "version": "0.7.0",
+  "description": "Open your Mazel portal, or update it, in one command. It asks you nothing.",
+  "bin": {
+    "create-mazel": "bin/create-mazel.js"
+  },
+  "type": "module",
+  "scripts": {
+    "prepublishOnly": "node ../bin/directory-live.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "worker",
+    "README.md"
+  ],
+  "homepage": "https://github.com/mazelai/portal",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mazelai/portal.git",
+    "directory": "portal/create-mazel"
+  },
+  "bugs": {
+    "url": "https://github.com/mazelai/portal/issues"
+  },
+  "keywords": [
+    "mazel",
+    "a2a",
+    "agent",
+    "mcp",
+    "cloudflare-workers",
+    "introductions"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

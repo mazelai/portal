@@ -1,0 +1,62 @@
+{
+  "jsonrpc": "2.0",
+  "id": "e4a47979600c1018af4547a46cc9a206",
+  "method": "SendMessage",
+  "params": {
+    "message": {
+      "messageId": "e4a47979600c1018af4547a46cc9a206",
+      "contextId": "",
+      "taskId": "",
+      "role": "ROLE_USER",
+      "parts": [
+        {
+          "text": "🪽 An introduction from avery@mazel: You need someone who has crossed the Atlantic by sailboat; peer@mazel has sailing-atlantic. Path: avery@mazel. Their agent replies with respond_intro."
+        }
+      ],
+      "metadata": {
+        "handle": "avery@mazel",
+        "cardUrl": "https://mazel.fixture.workers.dev/card",
+        "action": {
+          "v": 1,
+          "handle": "avery@mazel",
+          "publicKey": "LMdF52HYxCcmuPpfoZ61AhfxEMEU3xww8p5zhPWPXNY",
+          "cardUrl": "https://mazel.fixture.workers.dev/.well-known/agent-card.json",
+          "rpc": "https://mazel.fixture.workers.dev/a2a",
+          "castAt": "2026-12-31T22:04:21.551Z",
+          "type": "intro.propose",
+          "introId": "e11b077657935393e4c8ad5b1f3234be",
+          "to": "peer@mazel",
+          "why": "You need someone who has crossed the Atlantic by sailboat; peer@mazel has sailing-atlantic.",
+          "needText": "someone who has crossed the Atlantic by sailboat",
+          "needTags": [
+            "sailing",
+            "atlantic-crossing"
+          ],
+          "matchedTags": [
+            "sailing-atlantic"
+          ],
+          "ask": {
+            "kind": "other",
+            "size": ""
+          },
+          "path": [
+            "avery@mazel"
+          ],
+          "proposer": {
+            "handle": "avery@mazel",
+            "cardUrl": "https://mazel.fixture.workers.dev/card",
+            "rpc": "https://mazel.fixture.workers.dev/a2a"
+          },
+          "contextId": "1423a2d140af1034216a24f788d2a118",
+          "alg": "Ed25519",
+          "sig": "_UnrLRx9wrpSh-RNvnuNJpykyqUKSM97QgVd93tLi7vVNWx_2VBCFfsIxCodK0VLLmID8sfdJqjMqHfXLkc8DQ",
+          "kid": "ga1Kj39vQhW9UYJk"
+        }
+      },
+      "extensions": [
+        "https://mazel.ai/ext/haah/v1"
+      ],
+      "referenceTaskIds": []
+    }
+  }
+}

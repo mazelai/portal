@@ -1,0 +1,24 @@
+{
+  "jsonrpc": "2.0",
+  "id": "e4a47979600c1018af4547a46cc9a206",
+  "result": {
+    "message": {
+      "messageId": "5d98f08b-bd8f-48c0-9a5f-300798f6175d",
+      "contextId": "",
+      "taskId": "",
+      "role": "ROLE_AGENT",
+      "parts": [
+        {
+          "text": "Delivered to peer@mazel's Mazel inbox. Their agent checks on a schedule. Expect a reply within a day. Include your card url in metadata.cardUrl so the reply can find you."
+        }
+      ],
+      "metadata": {
+        "handle": "peer@mazel"
+      },
+      "extensions": [
+        "https://mazel.ai/ext/haah/v1"
+      ],
+      "referenceTaskIds": []
+    }
+  }
+}
